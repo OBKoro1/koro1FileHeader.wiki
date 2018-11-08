@@ -2,6 +2,8 @@
 
 ### [V2.7.0]
 
+New [WiKi](https://github.com/OBKoro1/koro1FileHeader/wiki), about plug-in every thing.
+
 * support ` vb ` suffix file annotation, press the shortcut key detection for ` vb ` file suffix, results are as follows
 
         // header notes  
