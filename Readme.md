@@ -1,103 +1,81 @@
 # koroFileHeader 
 
-> 一个读取用户自定义模板，通过快捷键添加文件头部注释、在光标处添加函数注释的`VsCode`插件
+> Read a user-defined template, by adding the file header comments shortcuts, add function annotations at the cursor ` VsCode ` plug-in
 
 ## language
 
-简体中文 | [English](https://github.com/OBKoro1/koro1FileHeader/blob/master/README_en-us.md)
+[简体中文](https://github.com/OBKoro1/koro1FileHeader/blob/master/README.md) | English
 
+## Some documents
 
-## 更新日志
+[Support language](https://github.com/OBKoro1/koro1FileHeader/blob/master/document/supportNotes-en.md)
 
-[更新日志](https://github.com/OBKoro1/koro1FileHeader/blob/master/CHANGELOG.md)
+[change log](https://github.com/OBKoro1/koro1FileHeader/blob/master/document/CHANGELOG_en.md)
 
-[常见问题](https://github.com/OBKoro1/koro1FileHeader/blob/master/commonProblems.md)
+[FAQ] (https://github.com/OBKoro1/koro1FileHeader/blob/master/document/commonProblems-en.md)
 
-## 简介
+## Introduction to the
 
-1. **文件头部添加注释**:
+1. **Add comments to the file header**:
    
-   *  在文件开头添加注释，记录文件信息
-   *  支持用户高度自定义注释选项
-   *  保存文件的时候，自动更新最后的编辑时间和编辑人
-   *  快捷键：`window`：`ctrl+alt+i`,`mac`：`ctrl+cmd+i`
+   *  Add comments at the beginning of the file to record the file information
+   *  Read user Settings and generate comment templates
+   *  When saving a file, automatically update the last edit time and editor
+   *  shortcuts：`window`：`ctrl+alt+i`,`mac`：`ctrl+cmd+i`
 
-2. **在光标处添加函数注释**:
+2. **Add function comments at the cursor**:
 
-    * 在光标处自动生成一个注释模板，下方有栗子
-    * 支持用户高度自定义注释选项
-    * 快捷键：`window`：`ctrl+alt+t`,`mac`：`ctrl+cmd+t`
-    * 快捷键不可用很可能是被占用了,[参考这里](https://github.com/OBKoro1/koro1FileHeader/issues/5)
+    * An annotation template is automatically generated at the cursor, with examples below
+    * Support user - defined file annotation templates
+    * shortcuts：`window`：`ctrl+alt+t`,`mac`：`ctrl+cmd+t`
+    * Be careful that the shortcut key is occupied
 
- 3. 支持不同语言的注释格式，如下。
+ 3. Support for annotation formats in different languages, as follows.
 
-## 支持注释格式：
+## Support for comment formatting：
 
+[Here](https://github.com/OBKoro1/koro1FileHeader/blob/master/document/supportNotes-en.md)
 
+## The installation
 
-头部注释和函数注释目前支持以下两种形式的注释：
+Search in Vscode expand store ` koroFileHeader `, click install.
 
-`/**/`形式，默认情况下将生成此类注释：
+## use
 
-    /*
-     * @Description: 
-     * @Author: OBKoro1
-     * @Date: 2018-08-20 00:26:26
-     * @LastEditors: OBKoro1
-     * @LastEditTime: 2018-11-01 10:34:14
-     */
+1. File header annotation：
 
-`'''`形式,读取`.py`后缀，自动生成`python`形式注释，无需配置：
-
-    '''
-    @Description: 
-    @Author: OBKoro1
-    @Date: 2018-10-24 21:57:52
-    @LastEditors: OBKoro1
-    @LastEditTime: 2018-11-01 10:35:54
-    '''
-
-[更多注释格式]()
-
-## 安装
-
-在 Vscode 扩展商店中搜索`koroFileHeader`,点击安装即可。
-
-## 使用
-
-1. 文件头部注释：
-
-    在当前编辑文件中使用快捷键:`window`：`ctrl+alt+t`/`mac`：`ctrl+cmd+t`,即可生成文件头部注释。
+    Use the shortcut key in the current edit file:`window`：`ctrl+alt+t`/`mac`：`ctrl+cmd+t`,File header comments can be generated。
     
-2. 函数注释：
+2. Function annotations：
    
-    1. 将光标放在函数行或者将光标放在函数上方的空白行
-    2. 使用快捷键`window`：`ctrl+alt+t`,`mac`：`ctrl+cmd+t`，即可生成函数注释。
-    3. 事实上，函数注释在文件的任意位置都可生成，这里需要自己控制。
+    1. Place the cursor on the function line or place the cursor on a blank line above the function
+    2. Use shortcuts`window`：`ctrl+alt+t`,`mac`：`ctrl+cmd+t`，You can generate function annotations。
+    3. In fact, function annotations can be generated anywhere in the file, where you need to control them.
 
-## 注释模板的设置
+## Comment template Settings
 
-* 默认配置:
+* The default configuration:
   
-  在用户首选项中搜索`fileheader`，默认配置为：
+  Search in the user preferences ` fileheader `, for the default configuration：
 
-        "fileheader.customMade": {} // 头部注释
-        "fileheader.cursorMode": {} // 函数注释 
+        "fileheader.customMade": {} // The head notes
+        "fileheader.cursorMode": {} // Function annotations 
 
-  用户未设置的情况下，头部注释和函数注释模板为：
+  If the user does not set, the header comment and function comment template are：
 
-    ![](https://user-gold-cdn.xitu.io/2018/10/15/166779bbd32b2eb8?w=835&h=669&f=gif&s=110037)
+    ![](./images/use.gif)
 
- * 自定义模板：
+
+ * Custom template：
     
-   1. 在用户设置中，搜索`fileheader`
-   2. 复制默认配置+修改配置,重启生效
-    
-      ![](https://user-gold-cdn.xitu.io/2018/10/15/16677ca54d2fd641?w=1904&h=1418&f=png&s=483788)
+   1. In user Settings, search`fileheader`
+   2. Copy the default configuration + modify the configuration and restart to take effect
+
+      ![](./images/setting.png)
       
-    如上设置，生成注释：
+    As above, generate comments：
 
-        // 文件头部注释
+        // File header annotation
         /*
          * @Description: 
          * @version: 
@@ -107,7 +85,7 @@
          * @LastEditors: OBKoro1
          * @LastEditTime: 2018-10-15 20:59:57
          */
-        // 函数注释
+        // Function annotations
         /**
          * @name: 
          * @test: test font
@@ -116,25 +94,22 @@
          * @return: 
          */
 
-### 自动更新最后编辑时间、编辑人：
+### Automatic update last edit time, editor：
 
-要开启这个功能，需要在首选项设置中填写对应的属性：
+To enable this feature, you need to fill in the appropriate properties in the preferences setting：
 
       "fileheader.customMade": {
-        "Date": "Do not edit", // 文件创建时间(不变)
-        "LastEditors": "OBKoro1", // 文件最后编辑者
+        "Date": "Do not edit", // File creation time (unchanged)
+        "LastEditors": "OBKoro1", // Editor at the end of the document
         "LastEditTime": "Do not edit" // 文件最后编辑时间
       }
-      // 不填写对应属性即关闭对应功能
+      // Close the corresponding function without filling in the corresponding attribute
 
 
-## 自动更新编辑时间
- 示例:
+## Update edit time automatically
 
-   ![](https://user-gold-cdn.xitu.io/2018/10/15/16677021413214ca?w=413&h=270&f=gif&s=49647)
+![](./images/updateTime.gif)
 
-## 最后
+## The last
 
-如果觉得还不错的话，就给个 [Star](https://github.com/OBKoro1/koro1FileHeader) ⭐️ 鼓励一下我吧~
-
-[博客](http://obkoro1.com/)、[前端积累文档](http://obkoro1.com/web_accumulate/accumulate/)、[公众号](https://user-gold-cdn.xitu.io/2018/5/1/1631b6f52f7e7015?w=344&h=344&f=jpeg&s=8317)、[GitHub](https://github.com/OBKoro1)
+If you feel good, then give a [Star] (https://github.com/OBKoro1/koro1FileHeader) ⭐ ️ encourage me ~
