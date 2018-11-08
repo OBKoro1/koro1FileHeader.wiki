@@ -12,7 +12,7 @@
 
 [change log](https://github.com/OBKoro1/koro1FileHeader/wiki/change-log)
 
-[FAQ] (https://github.com/OBKoro1/koro1FileHeader/wiki/FAQ)
+[FAQ](https://github.com/OBKoro1/koro1FileHeader/wiki/FAQ)
 
 ## Introduction to the
 
