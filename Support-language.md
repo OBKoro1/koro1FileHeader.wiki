@@ -4,6 +4,8 @@
 
 * `'''`：`python`
 
+* `<!-- -->`：`html`
+
 * `'`： `vba`
 
 ### The sample set：
@@ -46,7 +48,7 @@ By default, will generate `/**/` annotation, **in the form of annotation support
          * @return: 
          */
 
-### `'''`:
+###`'''`:
 
 * The head notes
 
@@ -66,6 +68,19 @@ By default, will generate `/**/` annotation, **in the form of annotation support
         @param {type} 
         @return: 
         '''
+
+### `<!-- -->`:html
+
+* The head notes
+
+        <!--
+        @Description: 
+        @Author: OBKoro1
+        @Github: https://github.com/OBKoro1
+        @Date: 2018-11-16 14:38:05
+        @LastEditors: OBKoro1
+        @LastEditTime: 2018-11-16 14:55:03
+        -->
 
 ### `'`：
 
