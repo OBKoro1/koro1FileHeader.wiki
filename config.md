@@ -37,11 +37,11 @@
 To enable this feature, you need to fill in the corresponding properties in the preferences setting:
 
       "fileheader.customMade": {
-        "Date": "Do not edit", // 文件创建时间(不变)
-        "LastEditors": "OBKoro1", // 文件最后编辑者
-        "LastEditTime": "Do not edit" // 文件最后编辑时间
+        "Date": "Do not edit", // File creation time (unchanged)
+        "LastEditors": "OBKoro1", // Editor at the end of the document
+        "LastEditTime": "Do not edit" // File last edit time
       }
-      // 不填写对应属性即关闭对应功能
+      // Close the corresponding function without filling in the corresponding attribute
 
 ### Plug-in configuration
 
