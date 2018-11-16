@@ -4,11 +4,14 @@
 
 ## language
 
-[简体中文](https://github.com/OBKoro1/koro1FileHeader/blob/master/README.md) | English
+[简体中文](https://github.com/OBKoro1/koro1FileHeader/wiki) | English
+
 
 ## Some documents
 
 [Support language](https://github.com/OBKoro1/koro1FileHeader/wiki/Support-language)
+
+[config](https://github.com/OBKoro1/koro1FileHeader/wiki/config)
 
 [change log](https://github.com/OBKoro1/koro1FileHeader/wiki/change-log)
 
@@ -16,100 +19,46 @@
 
 ## Introduction to the
 
-1. **Add comments to the file header**:
-   
-   *  Add comments at the beginning of the file to record the file information
-   *  Read user Settings and generate comment templates
-   *  When saving a file, automatically update the last edit time and editor
-   *  shortcuts：`window`：`ctrl+alt+i`,`mac`：`ctrl+cmd+i`
+1. **file header with comments**:
 
-2. **Add function comments at the cursor**:
+    * add comments at the beginning of the file to record the file information
+    * supports user highly customized annotation options
+    * when saving a file, the last edit time and editor are automatically updated
+    * shortcuts: ` window ` : `ctrl+alt+t`, ` MAC` : `ctrl+cmd+i`
 
-    * An annotation template is automatically generated at the cursor, with examples below
-    * Support user - defined file annotation templates
-    * shortcuts：`window`：`ctrl+alt+t`,`mac`：`ctrl+cmd+t`
-    * Be careful that the shortcut key is occupied
+2. ** add function comment at cursor **:
 
- 3. Support for annotation formats in different languages, as follows.
+    * automatically generates a comment template at the cursor, with chestnuts underneath
+    * supports user highly customized annotation options
+    * shortcuts: ` window ` : `ctrl+alt+t`,  `MAC` : `ctrl+cmd+t`
+    * shortcuts unavailable is likely to be occupied, reference [here](https://github.com/OBKoro1/koro1FileHeader/issues/5)
 
-## Support for comment formatting：
+3. Support for annotation formats in different languages, as follows.
 
-[Here](https://github.com/OBKoro1/koro1FileHeader/wiki/Support-language)
-
-## The installation
+## install
 
 Search in Vscode expand store ` koroFileHeader `, click install.
 
-## use
+## Use
 
-1. File header annotation：
+1.  example：
 
-    Use the shortcut key in the current edit file:`window`：`ctrl+alt+t`/`mac`：`ctrl+cmd+t`,File header comments can be generated。
+    ![](https://user-gold-cdn.xitu.io/2018/11/16/1671bdd20f313a29?w=662&h=744&f=gif&s=448070)
+
+2. File header annotation：
+
+    In the current edit the file using shortcut: ` window ` : `ctrl+alt+t`, ` MAC` : `ctrl+cmd+i`, can generate the file header comments.
     
-2. Function annotations：
+3. Function annotations：
    
-    1. Place the cursor on the function line or place the cursor on a blank line above the function
-    2. Use shortcuts`window`：`ctrl+alt+t`,`mac`：`ctrl+cmd+t`，You can generate function annotations。
-    3. In fact, function annotations can be generated anywhere in the file, where you need to control them.
+    * place the cursor on the function line or place the cursor on the blank line above the function
+    * use shortcuts ` window ` : `ctrl+alt+t`,  `MAC` : `ctrl+cmd+t`, the function can generate comments.
+    * in fact, function annotations can be generated anywhere in the file, where you need to control them.
 
 ## Comment template Settings
 
-* The default configuration:
-  
-  Search in the user preferences ` fileheader `, for the default configuration：
+The setup is also super convenient，[here](https://github.com/OBKoro1/koro1FileHeader/wiki/config)
 
-        "fileheader.customMade": {} // The head notes
-        "fileheader.cursorMode": {} // Function annotations 
+## 最后
 
-  If the user does not set, the header comment and function comment template are：
-
-    ![](./images/use.gif)
-
-
- * Custom template：
-    
-   1. In user Settings, search`fileheader`
-   2. Copy the default configuration + modify the configuration and restart to take effect
-
-      ![](./images/setting.png)
-      
-    As above, generate comments：
-
-        // File header annotation
-        /*
-         * @Description: 
-         * @version: 
-         * @Company: BAT
-         * @Author: OBKoro1
-         * @Date: 2018-10-15 20:59:57
-         * @LastEditors: OBKoro1
-         * @LastEditTime: 2018-10-15 20:59:57
-         */
-        // Function annotations
-        /**
-         * @name: 
-         * @test: test font
-         * @msg: 
-         * @param {type} 
-         * @return: 
-         */
-
-### Automatic update last edit time, editor：
-
-To enable this feature, you need to fill in the appropriate properties in the preferences setting：
-
-      "fileheader.customMade": {
-        "Date": "Do not edit", // File creation time (unchanged)
-        "LastEditors": "OBKoro1", // Editor at the end of the document
-        "LastEditTime": "Do not edit" // 文件最后编辑时间
-      }
-      // Close the corresponding function without filling in the corresponding attribute
-
-
-## Update edit time automatically
-
-![](./images/updateTime.gif)
-
-## The last
-
-If you feel good, then give a [Star] (https://github.com/OBKoro1/koro1FileHeader) ⭐ ️ encourage me ~
+If you feel good, then give a [Star](https://github.com/OBKoro1/koro1FileHeader) ⭐ ️ encourage me ~
