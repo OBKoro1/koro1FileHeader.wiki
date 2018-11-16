@@ -4,7 +4,7 @@
 
 ## language
 
-简体中文 | [English](https://github.com/OBKoro1/koro1FileHeader/wiki/Readme)
+简体中文 | [English](https://github.com/OBKoro1/koro1FileHeader/wiki/README_en-us)
 
 
 ## 一些文档
