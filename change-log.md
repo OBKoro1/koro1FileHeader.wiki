@@ -1,4 +1,15 @@
-# CHANGELOG
+### [V2.8.0]
+
+  * New plug-in support ` suffix ` HTML file header comments, results are as follows:
+
+        <!--
+        @Description: 
+        @Author: OBKoro1
+        @Github: https://github.com/OBKoro1
+        @Date: 2018-11-16 14:38:05
+        @LastEditors: OBKoro1
+        @LastEditTime: 2018-11-16 14:55:03
+        -->
 
 ### [V2.7.0]
 
