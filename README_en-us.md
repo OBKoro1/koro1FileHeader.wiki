@@ -43,8 +43,7 @@ Search in Vscode expand store ` koroFileHeader `, click install.
 
 1.  example：
 
-    ![](https://user-gold-cdn.xitu.io/2018/11/16/1671bdd20f313a29?w=662&h=744&f=gif&s=448070)
-
+    ![](http://ww1.sinaimg.cn/large/005Y4rCogy1fx9zwdxcaeg30ie0kok39.gif)
 2. File header annotation：
 
     In the current edit the file using shortcut: ` window ` : `ctrl+alt+t`, ` MAC` : `ctrl+cmd+i`, can generate the file header comments.
