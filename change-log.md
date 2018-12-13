@@ -1,3 +1,21 @@
+### [V3.0.0]
+
+  * Add the symbol of custom annotation, the appearance of annotation generation is entirely under your control, please see [plug-in configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/config#plug-in-configuration) for details.
+
+  * Header comments and function comments now **support Chinese as a comment attribute**, such as:
+
+        "fileheader.cursorMode": {
+          "Date": "Do not edit",
+          "作者": "your name",
+          "功能": ""
+        }
+
+  * add Date field to function annotation, set the time when this field can generate function annotation
+
+  * fixed a bug that failed to update the last edit time when the number of lines in the file was less than 20
+
+  * fixed a bug that the function comment could not generate on the last line
+
 ### [V2.9.0]
 
   * New plug-in support ` vue ` HTML file header comments, results are as follows:
