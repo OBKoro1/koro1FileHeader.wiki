@@ -49,6 +49,30 @@ Reference template set way, find the configuration items ` fileheader. ConfigObj
 
 ## configuration:
 
+### Custom annotation notation：
+
+    "fileheader.configObj": {
+        "annotationStr": {
+            "head": "/*", // Customize comment headers
+            "middle": " * @", // Customize the middle portion of the comment (note the whitespace, which is also part of the final comment generation)
+            "end": " */", // Customize the end of the comment
+            "use": false // Whether to use custom annotation notation
+        }
+    }
+
+This configuration is the default configuration and, if used (use:true), the generated annotation is：
+
+    /*
+     * @Author: OBKoro1
+     * @Github: https://github.com/OBKoro1
+     * @Date: 2018-12-12 18:50:10
+     * @LastEditors: OBKoro1
+     * @LastEditTime: 2018-12-13 15:54:05
+     * @Description: 
+     */
+
+The significance of this configuration is that in case the project is not maintained in the future, a new popular language will appear and the annotation form will be different. Users can also customize the notation to be annotated.
+
 ### Date field time option:
 
 ` createFileTime ` default file creation time, for this will be set to false the fields can be changed to the current annotation insertion time.
