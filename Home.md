@@ -33,7 +33,9 @@
     * 快捷键：`window`：`ctrl+alt+t`,`mac`：`ctrl+cmd+t`
     * 快捷键不可用很可能是被占用了,[参考这里](https://github.com/OBKoro1/koro1FileHeader/issues/5)
 
- 3. 支持不同语言的注释格式，如下。
+ 3. [支持不同语言的注释格式](https://github.com/OBKoro1/koro1FileHeader/wiki/%E6%94%AF%E6%8C%81%E8%AF%AD%E8%A8%80)
+
+ 4. [自定义注释符号](https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE#%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B3%A8%E9%87%8A%E7%AC%A6%E5%8F%B7)，再也不用担心冷门语言插件不支持了！
 
 ## 安装
 
@@ -43,7 +45,8 @@
 
 1.  栗子：
 
-    ![](http://ww1.sinaimg.cn/large/005Y4rCogy1fx9zwdxcaeg30ie0kok39.gif)
+    ![](https://user-gold-cdn.xitu.io/2018/11/16/1671bdd20f313a29?w=662&h=744&f=gif&s=448070)
+
 
 2. 文件头部注释：
 
