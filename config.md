@@ -74,6 +74,8 @@ This configuration is the default configuration and, if used (use:true), the gen
 
 **The significance of this configuration is that in case the project is not maintained in the future, a new popular language will appear and the annotation form will be different. Users can also customize the notation to be annotated**.
 
+See here, really not the top right corner of the reward me a **Star** ⭐ ️?
+
 ### Date field time option:
 
 ` createFileTime ` default file creation time, for this will be set to false the fields can be changed to the current annotation insertion time.
