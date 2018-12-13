@@ -33,7 +33,9 @@
     * shortcuts: ` window ` : `ctrl+alt+t`,  `MAC` : `ctrl+cmd+t`
     * shortcuts unavailable is likely to be occupied, reference [here](https://github.com/OBKoro1/koro1FileHeader/issues/5)
 
-3. Support for annotation formats in different languages, as follows.
+3. [Support for different language annotation formats](https://github.com/OBKoro1/koro1FileHeader/wiki/Support-language)
+
+4. [custom comment symbol](https://github.com/OBKoro1/koro1FileHeader/wiki/config#custom-annotation-notation), no longer need to worry about unpopular language plug-ins do not support!
 
 ## install
 
