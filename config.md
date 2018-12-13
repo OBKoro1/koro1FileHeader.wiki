@@ -10,7 +10,8 @@
 * custom template:
 
     * in the user Settings, search ` fileheader `
-    * copy the default configuration + modify the configuration and restart to take effect
+    * **copy the default configuration + modify the configuration** 
+    * **Restart the editor to take effect**
 
         ![](http://ww1.sinaimg.cn/large/005Y4rCogy1fxa0frvwowj310s0iujwt.jpg)
 
