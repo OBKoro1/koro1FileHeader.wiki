@@ -8,6 +8,12 @@
 
 * `'`： `vba`
 
+### Custom comment symbol:
+
+For details see [plug-in configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/config#custom-annotation-notation), which does not support the comments form, the custom can also use!
+
+
+
 ### The sample set：
 
     "fileheader.customMade": {
