@@ -78,4 +78,6 @@ See here, really not the top right corner of the reward me a **Star** ⭐ ️?
 
 ### Date field time option:
 
-` createFileTime ` default file creation time, for this will be set to false the fields can be changed to the current annotation insertion time.
+Header notes: ` createFileTime ` default file creation time, for this will be set to false the fields can be changed to the current annotation insertion time.
+
+Function annotations: V3.0 function annotations also support the Date field, which generates the time when the function annotations are inserted.
