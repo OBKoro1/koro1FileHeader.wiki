@@ -26,7 +26,7 @@
     * when saving a file, the last edit time and editor are automatically updated
     * shortcuts: ` window ` : `ctrl+alt+t`, ` MAC` : `ctrl+cmd+i`
 
-2. ** add function comment at cursor **:
+2. **add function comment at cursor**:
 
     * automatically generates a comment template at the cursor, with chestnuts underneath
     * supports user highly customized annotation options
@@ -36,6 +36,8 @@
 3. [Support for different language annotation formats](https://github.com/OBKoro1/koro1FileHeader/wiki/Support-language)
 
 4. [custom comment symbol](https://github.com/OBKoro1/koro1FileHeader/wiki/config#custom-annotation-notation), no longer need to worry about unpopular language plug-ins do not support!
+
+5. [automatically add comments head](https://github.com/OBKoro1/koro1FileHeader/wiki/config#2-automatically-add-file-header-comments-optional)
 
 ## install
 
