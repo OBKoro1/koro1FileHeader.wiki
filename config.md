@@ -17,7 +17,7 @@
 
     * As above, generate comments:
 
-           // head
+           // head shortcuts: window：ctrl+alt+i,mac：ctrl+cmd+i
            /*
             * @Description: 
             * @Author: OBKoro1
@@ -26,7 +26,7 @@
             * @LastEditors: OBKoro1
             * @LastEditTime: 2018-11-16 16:04:42
             */
-            // function
+            // function shortcuts：window：ctrl+alt+t,mac：ctrl+cmd+t
             /**
              * @description: 
              * @param {type} 
@@ -82,8 +82,34 @@ in case the project is not maintained in the future, new popular languages will 
 
 See here, I really so well-meaning, avoid the upper right corner to watch me a **Star ⭐**?
 
-### Date field time option:
+### 2. Automatically add file header comments (optional):
 
+    "Fileheader. ConfigObj" : {
+      "AutoAdd ": false, // set this option to true to turn on
+    }
+
+**configuration rules** :
+
+This option is for those (like myself) who always forget to add header comments to their files.
+
+When this option is turned on, the plug-in will detect if the currently saved file has a header comment, and if not, it will automatically add a header comment (as if you pressed a shortcut to the header comment).
+
+**rules for detecting whether a file has header comments**:
+
+1. The first 15 lines have no comments entered into the language/custom
+2. Enter the comments, there can be no ` LastEditors `, ` LastEditTime `, ` Date ` three fields
+
+**this means that you don't have these three fields in your comment template, so don't turn on this feature, because it will add header comments indefinitely**.
+
+**in this plug-in, all three Settings have their own functions, so these three fields are the detection criteria**
+
+If both conditions are met, the plug-in will view the file as having no header comments and automatically add header comments to the file when it is saved.
+
+### 3. Date field time option:
+
+    "fileheader.configObj": {
+       "createFileTime": true, // Set this to false and change to the current time the annotation was generated
+     }
 Header notes: ` createFileTime ` default file creation time, for this will be set to false the fields can be changed to the current annotation insertion time.
 
 Function annotations: V3.0 function annotations also support the Date field, which generates the time when the function annotations are inserted.
