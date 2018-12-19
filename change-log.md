@@ -1,3 +1,7 @@
+### [V3.1.0]
+
+* added automatic header comment function, no longer need to worry about forgetting to add header comment to the file! To [configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/config#2-automatically-add-file-header-comments-optional) for details.
+
 ### [V3.0.0]
 
   * Add the symbol of custom annotation, the appearance of annotation generation is entirely under your control, please see [plug-in configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/config#plug-in-configuration) for details.
