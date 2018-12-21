@@ -105,7 +105,53 @@ When this option is turned on, the plug-in will detect if the currently saved fi
 
 If both conditions are met, the plug-in will view the file as having no header comments and automatically add header comments to the file when it is saved.
 
-### 3. Date field time option:
+### 3. The header comments which line to insert：
+
+    "fileheader.configObj": {
+      "headInsertLine": {
+        "php": 2 // PHP suffix to the file, insert the file header comment in the second line
+      }
+    }
+
+**The rules**：
+
+* the default is to insert header comments into the first line
+The * format is shown above.
+* number of lines inserted: the number of lines in the file is insufficient. The comment will be inserted into the last line (as shown below).
+
+**demo**：
+
+Original file (two lines) :
+
+    <?php
+    ?>
+
+Insert the header comment into the second line:
+
+    <?php
+    /*
+     * @Author: OBKoro1
+     * @Github: https://github.com/OBKoro1
+     * @Date: 2018-12-21 10:49:35
+     * @LastEditors: OBKoro1
+     * @LastEditTime: 2018-12-21 17:06:07
+     * @Description: 
+     */
+    ?>
+Insert header comment into line 3, ** insufficient number of lines demo ** :
+
+    <?php
+    ?>/*
+     * @Author: OBKoro1
+     * @Github: https://github.com/OBKoro1
+     * @Date: 2018-12-21 10:49:35
+     * @LastEditors: OBKoro1
+     * @LastEditTime: 2018-12-21 17:12:46
+     * @Description: 
+     */
+
+
+### 4. Date field time option:
 
     "fileheader.configObj": {
        "createFileTime": true, // Set this to false and change to the current time the annotation was generated
