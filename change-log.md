@@ -1,3 +1,41 @@
+### [V3.2.0]
+
+  * Plug-in [support according to the file suffix, comments inserted into the head counterparts](https://github.com/OBKoro1/koro1FileHeader/wiki/config#3-the-header-comments-which-line-to-insert), such as ` PHP ` :
+
+        <?php
+        // The first line need to ` <? PHP ` annotation will not take effect
+        /*
+         * @Author: OBKoro1
+         * @Github: https://github.com/OBKoro1
+         * @Date: 2018-12-21 10:49:35
+         * @LastEditors: OBKoro1
+         * @LastEditTime: 2018-12-21 13:12:37
+         * @Description: 
+         */
+        ?>
+
+  * Plugins add support ` md ` suffix file head, results are as follows:
+
+        <!--
+        * @Author: OBKoro1
+        * @Github: https://github.com/OBKoro1
+        * @Date: 2018-12-20 13:43:44
+        * @LastEditors: OBKoro1
+        * @LastEditTime: 2018-12-20 13:48:36
+        * @Description: 
+        -->
+    I usually write ` markdown ` is more, can be used to record ` md ` creation date and modification date.
+
+  * The plug-in supports online modification of data in the configuration, modification of the configuration, and no need to restart VsCode again!
+
+  * Update the default configuration function annotations, ` MSG ` replaced with ` description `, such ` description ` in VsCode will highlight:
+
+        /**
+         * @description: 
+         * @param {type} 
+         * @return: 
+         */
+
 ### [V3.1.0]
 
 * added automatic header comment function, no longer need to worry about forgetting to add header comment to the file! To [configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/config#2-automatically-add-file-header-comments-optional) for details.
