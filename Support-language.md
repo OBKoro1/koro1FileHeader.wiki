@@ -1,10 +1,10 @@
 ### Support language：
 
-* `/**/`：`Javascript`/`Java`/`go`/`C++`/`C`
+* `/**/`：`Javascript`/`Java`/`go`/`C++`/`C`/`php`
 
 * `'''`：`python`
 
-* `<!-- -->`：`html`/`vue`
+* `<!-- -->`：`html`/`vue`/`markdown`
 
 * `'`： `vba`
 
