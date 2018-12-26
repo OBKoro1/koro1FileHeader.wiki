@@ -12,7 +12,7 @@ Plug-in opens the annotation[automatically add head](https://github.com/OBKoro1/
 
 * there are some language, plug-in without support, add [comments default](https://github.com/OBKoro1/koro1FileHeader/wiki/config#custom-annotation-notation), may not be fit, can lead to problems.
 
-But it's also optional, **will [autoAlready](配置) close, i.e. automatically add header comments to all files, the option is in your hands**.
+But it's also optional, **will [autoAlready](https://github.com/OBKoro1/koro1FileHeader/wiki/config#autoalready-already-allows-header-comments-to-be-automatically-added-to-only-supported-languages) close, i.e. automatically add header comments to all files, the option is in your hands**.
 
 ### The Date field is not the current time?
 
