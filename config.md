@@ -105,6 +105,23 @@ When this option is turned on, the plug-in will detect if the currently saved fi
 
 If both conditions are met, the plug-in will view the file as having no header comments and automatically add header comments to the file when it is saved.
 
+### autoAlready: already allows header comments to be automatically added to only supported languages
+
+    "Fileheader. ConfigObj" : {
+       "AutoAdd ": true, // autoAdd header comment can only be added automatically if it is turned on
+       "AutoAlready ": true, // is turned on by default: only supported languages can automatically add header comments. False: all files can automatically add header comments
+    }
+
+**why did you add this configuration?**
+
+* like ` .json ` this type of file, the file can not add a comment
+
+* there are some language, plug-in without support, add [comments default](https://github.com/OBKoro1/koro1FileHeader/wiki/config#custom-annotation-notation), may not be fit, can lead to problems.
+
+So plug-in opened automatically add comments after the head, **the default only to support [language](https://github.com/OBKoro1/koro1FileHeader/wiki/Support-language) automatically adds header comment**.
+
+But this is also optional, **turn autoAlready off, that is, automatically add header comments to all files, the option is in your hands**.
+
 ### 3. The header comments which line to insert：
 
     "fileheader.configObj": {
