@@ -1,3 +1,9 @@
+### [V3.3.0]
+
+  * The new configuration [autoAlready](https://github.com/OBKoro1/koro1FileHeader/wiki/config#autoalready-already-allows-header-comments-to-be-automatically-added-to-only-supported-languages) : Open the [automatically add comment function head](https://github.com/OBKoro1/koro1FileHeader/wiki/config#2-automatically-add-file-header-comments-optional), the default only to support [language](https://github.com/OBKoro1/koro1FileHeader/wiki/config#custom-annotation-notation) file automatically add comments head .
+
+    And this is necessary because it turns out that there are problems. Understand [configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/config#autoalready-already-allows-header-comments-to-be-automatically-added-to-only-supported-languages)
+
 ### [V3.2.0]
 
   * Plug-in [support according to the file suffix, comments inserted into the head counterparts](https://github.com/OBKoro1/koro1FileHeader/wiki/config#3-the-header-comments-which-line-to-insert), such as ` PHP ` :
