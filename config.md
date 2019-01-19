@@ -50,7 +50,68 @@ Reference template set way, find the configuration items ` fileheader. ConfigObj
 
 ## configuration:
 
-### Custom annotation notation：
+### Custom annotation notation
+
+#### User-defined comment symbol
+
+**Language notes on custom annotation form**:
+ 
+1.  **is the highest level, the configuration will cover plug-in annotation format [language](https://github.com/OBKoro1/koro1FileHeader/wiki/%E6%94%AF%E6%8C%81%E8%AF%AD%E8%A8%80)**
+2. **any language/file (new language, special file), the user can set the corresponding annotation symbol, as long as the format in the chestnut is the same as above**.
+3. There is a scene: as mentioned in [issue](https://github.com/OBKoro1/koro1FileHeader/issues/18),  **some libraries will have special request for the annotation format, for its identification, library will handle**. Plug-in standard annotation format doesn't meet the demand, at this time in ` config. Language ` add a configuration.
+
+```js
+/ / set
+"fileheader.configObj": {
+    "language": {
+        "languagetest": {
+            "head": "/$$",
+            "middle": " $ @",
+            "end": " $/"
+        },
+        "java": {
+            "head": "/**",
+            "middle": " * @",
+            "end": " */"
+        }
+    },
+}
+```
+**language setting**:
+
+1. `language` the following attributes can be a file suffix, also can be language types, such as ` test.js `, ` js ` is file suffix, ` javascript ` is language types.
+2. It is recommended to use the file suffix for setting, which is less prone to errors.
+
+**comment result of the above Settings** :
+
+` test. Languagetest ` file matching set of ` languagetest ` options:
+
+```js
+/$$
+ $ @Author: OBKoro1
+ $ @Github: https://github.com/OBKoro1
+ $ @Date: 2019-01-19
+ $ @LastEditors: OBKoro1
+ $ @LastEditTime: 2019-01-19
+ $ @Description: 头部注释
+ $/
+/$$
+ $ @description: 函数注释
+ $ @param {type} 
+ $ @return: 
+ $/
+```
+Cover the plugin's own ` Java ` file formats:
+
+```js
+/**
+ * @description: 插件中是/*开头，这里设置成/**
+ * @param {type} 
+ * @return: 
+ */
+```
+
+#### Default comment form:
 
     "fileheader.configObj": {
         "annotationStr": {
@@ -69,12 +130,17 @@ This configuration is the default configuration and, if used (use:true), the gen
      * @Date: 2018-12-12 18:50:10
      * @LastEditors: OBKoro1
      * @LastEditTime: 2018-12-13 15:54:05
-     * @Description: 
+     * @Description: head annotation
+     */
+    /*
+     * @description: 
+     * @param {type} 
+     * @return: function annotation
      */
 
 **configuration rules** :
 
-Plug-in will give preference to have supported languages, when matching has supported languages, and ` use ` option to true, will use this configuration.
+Plug-in priority matching ` config. Language ` (users to set a custom symbol), and then match the plug-in [supported language](https://github.com/OBKoro1/koro1FileHeader/wiki/%E6%94%AF%E6%8C%81%E8%AF%AD%E8%A8%80), not when matching has supported languages, and ` use ` option to true, will use this configuration.
 
 **The significance of this configuration is**：
 
@@ -170,9 +236,29 @@ Insert header comment into line 3, ** insufficient number of lines demo ** :
 
 ### 4. Date field time option:
 
+#### Current time/file creation time:
+
     "fileheader.configObj": {
        "createFileTime": true, // Set this to false and change to the current time the annotation was generated
      }
 Header notes: ` createFileTime ` default file creation time, for this will be set to false the fields can be changed to the current annotation insertion time.
 
 Function annotations: V3.0 function annotations also support the Date field, which generates the time when the function annotations are inserted.
+
+#### Accurate to date:
+
+``` js
+"Fileheader. ConfigObj" : {
+"TimeNoDetail ": false, // true to date
+}
+```
+Set to false:
+
+```js
+* @ Date: 2019-01-19 21:29:11
+```
+Set to true:
+
+```js
+* @ Date: 2019-01-19
+```
