@@ -1,3 +1,14 @@
+### [V3.4.0]
+
+* custom language annotation, for more details, see [configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE#%E7%94%A8%E6%88%B7%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B3%A8%E9%87%8A%E7%AC%A6%E5%8F%B7), here are some guidelines:
+1. **is the highest level, the configuration will cover plug-in annotation format [language](https://github.com/OBKoro1/koro1FileHeader/wiki/%E6%94%AF%E6%8C%81%E8%AF%AD%E8%A8%80)**
+2. **any language/file (new language, special file), the user can set the corresponding annotation symbol**
+3. There is a scene: as mentioned in [issue](https://github.com/OBKoro1/koro1FileHeader/issues/18), **some libraries will have special request for the annotation format, for its identification, library will handle**. Plug-in standard annotation format doesn't meet the demand, at this time in ` config. Language ` add a configuration.
+
+* custom time format, two forms:
+1. ` 2019-01-19 21:29:11 `
+2. ` 2019-01-19 `
+
 ### [V3.3.0]
 
   * The new configuration [autoAlready](https://github.com/OBKoro1/koro1FileHeader/wiki/config#autoalready-already-allows-header-comments-to-be-automatically-added-to-only-supported-languages) : Open the [automatically add comment function head](https://github.com/OBKoro1/koro1FileHeader/wiki/config#2-automatically-add-file-header-comments-optional), the default only to support [language](https://github.com/OBKoro1/koro1FileHeader/wiki/config#custom-annotation-notation) file automatically add comments head .
