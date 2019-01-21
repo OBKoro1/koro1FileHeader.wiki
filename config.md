@@ -79,8 +79,8 @@ Reference template set way, find the configuration items ` fileheader. ConfigObj
 ```
 **language setting**:
 
-1. `language` the following attributes can be a file suffix, also can be language types, such as ` test.js `, ` js ` is file suffix, ` javascript ` is language types.
-2. It is recommended to use the file suffix for setting, which is less prone to errors.
+1. ` language ` the following attributes can be a file suffix, also can be language types, such as ` test. The js `, ` javascript ` is language types, ` js ` is file suffix.
+2. Set the priority language type. If the language type is not good, then use the file suffix.
 
 **comment result of the above Settings** :
 
