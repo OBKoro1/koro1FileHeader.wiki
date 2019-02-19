@@ -1,3 +1,22 @@
+### [V3.5.0]
+
+* [Add content in front of the file header comments](https://github.com/OBKoro1/koro1FileHeader/wiki/config#5-insert-content-before-the-header-comment), ` py ` file front generally want to add two lines, such as:
+
+```
+#! The/usr/bin/env python
+# coding = utf-8
+' ' '
+@ the Author: TavisD
+@ Date: 2017-10-16 13:03:37
+@ LastEditors: TavisD
+12:26:24 @ LastEditTime: 2019-01-11
+@ the Description: the file content
+' ' '
+```
+
+* special fields: ` Date `, ` LastEditTime `, ` LastEditors `, [allows the user to custom](https://github.com/OBKoro1/koro1FileHeader/wiki/config#6special-fields-allow-customization).
+
+
 ### [V3.4.0]
 
 * custom language annotation, for more details, see [configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE#%E7%94%A8%E6%88%B7%E8%87%AA%E5%AE%9A%E4%B9%89%E6%B3%A8%E9%87%8A%E7%AC%A6%E5%8F%B7), here are some guidelines:
