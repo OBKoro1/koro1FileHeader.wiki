@@ -79,8 +79,8 @@ Reference template set way, find the configuration items ` fileheader. ConfigObj
 ```
 **language setting**:
 
-1. ` language ` the following attributes can be a file suffix, also can be language types, such as ` test. The js `, ` javascript ` is language types, ` js ` is file suffix.
-2. Set the priority language type. If the language type is not good, then use the file suffix.
+1. `language` the following attributes can be a file suffix, also can be language types, such as ` test.js `, ` js ` is file suffix, ` javascript ` is language types.
+2. It is recommended to use the file suffix for setting, which is less prone to errors.
 
 **comment result of the above Settings** :
 
@@ -261,4 +261,68 @@ Set to true:
 
 ```js
 * @ Date: 2019-01-19
+```
+
+
+### 5. Insert content before the header comment：
+
+```js
+"fileheader.configObj": {
+  "beforeAnnotation": {
+    "py": "#!/usr/bin/env python\n# coding=UTF-8" // Py file default, can be modified
+  }
+}
+```
+
+** rule**：
+
+1. **Fill in the corresponding file suffix**, such as ` py `.
+2. To add the contents of the write directly into, newline ` \ n `
+
+As these two [issue](https://github.com/OBKoro1/koro1FileHeader/issues/17) and [issue](https://github.com/OBKoro1/koro1FileHeader/issues/21)  referred to in the , ` python ` file head needs to be similar to the following two line necessary contents.
+
+The above Settings, and finally in ` test.py` file according to the head annotation is the effect of the shortcut appears:
+
+```
+#!/usr/bin/env python
+# coding=UTF-8
+'''
+@Author: OBKoro1
+@Date: 2019-02-18 13:03:37
+@LastEditors: OBKoro1
+@LastEditTime: 2019-02-19 12:26:24
+'''
+```
+
+### 6.Special fields allow customization
+
+At present there are three special fields in the plug-in: ` Date `, ` LastEditTime `, ` LastEditors `
+
+Similar ` Date ` fields, have their own defined fields in static blog (such as: ` updated_at `), not ` Date `.
+
+```js
+"fileheader.configObj": {
+  "specialOptions":{
+    "Date": "since",
+    "LastEditTime": "lastTime",
+    "LastEditors": "LastAuthor"
+  }
+}
+```
+
+1. Default to null object, that is, do not change the special field.
+2. You can set only one field, or both.
+3. When you change the special fields, the comments and plug-ins that use the old special fields have been processed and can be eaten safely.
+4. **note**: if **is used by the team, team members are required to modify**. Otherwise, the last edit time/last editor will not be updated automatically, and the new special field will not be detected if the last edit time/last editor is opened. As a result, the plug-in will automatically add header comments.
+
+The end result is:
+
+```js
+/*
+ * @Author: OBKoro1
+ * @Github: https://github.com/OBKoro1
+ * @LastAuthor: OBKoro1
+ * @since: 2018-12-24 12:45:58
+ * @lastTime: 2019-02-19 13:59:35
+ */
 ```
