@@ -301,6 +301,12 @@ At present there are three special fields in the plug-in: ` Date `, ` LastEditTi
 Similar ` Date ` fields, have their own defined fields in static blog (such as: ` updated_at `), not ` Date `.
 
 ```js
+  "fileheader.customMade":{
+    "Author": "OBKoro1",
+    "Date": "Do not edit",
+    "LastEditTime": "Do not edit",
+    "LastEditors": "Do not edit"
+  },
 "fileheader.configObj": {
   "specialOptions":{
     "Date": "since",
@@ -320,7 +326,6 @@ The end result is:
 ```js
 /*
  * @Author: OBKoro1
- * @Github: https://github.com/OBKoro1
  * @LastAuthor: OBKoro1
  * @since: 2018-12-24 12:45:58
  * @lastTime: 2019-02-19 13:59:35
