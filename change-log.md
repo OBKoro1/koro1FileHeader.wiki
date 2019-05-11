@@ -1,3 +1,16 @@
+# Change log
+
+### [V3.7.0]
+
+* new afterAnnotation configuration, rear annotation is used to add configuration, the scene is similar to [issue](https://github.com/OBKoro1/koro1FileHeader/issues/32)
+* repair ` Date ` and ` LastEditTime ` the sequence of the fields with the [order](https://github.com/OBKoro1/koro1FileHeader/issues/38) in the configuration (always inserted into the last)
+* repair custom annotations have extra space, cannot automatically update the time [bugs](https://github.com/OBKoro1/koro1FileHeader/issues/27)
+* default in ` py ` file comments add content to remove in front of the head, [need to add](https://github.com/OBKoro1/koro1FileHeader/issues/21).
+
+### [V3.6.0]
+
+* [Fix the bug](https://github.com/OBKoro1/koro1FileHeader/issues/23)
+
 ### [V3.5.0]
 
 * [Add content in front of the file header comments](https://github.com/OBKoro1/koro1FileHeader/wiki/config#5-insert-content-before-the-header-comment), ` py ` file front generally want to add two lines, such as:
