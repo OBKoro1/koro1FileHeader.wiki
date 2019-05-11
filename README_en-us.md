@@ -39,6 +39,8 @@
 
 5. [automatically add comments head](https://github.com/OBKoro1/koro1FileHeader/wiki/config#2-automatically-add-file-header-comments-optional)
 
+6. Check out more [configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE), and there are more requirements can be to carry my [issue](https://github.com/OBKoro1/koro1FileHeader/issues).
+
 ## install
 
 Search in Vscode expand store ` koroFileHeader `, click install.
