@@ -2,7 +2,7 @@
 
 ### [V3.7.0]
 
-* new afterAnnotation configuration, rear annotation is used to add configuration, the scene is similar to [issue](https://github.com/OBKoro1/koro1FileHeader/issues/32)
+* new[ afterAnnotation configuration](https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE#%E5%A4%B4%E9%83%A8%E6%B3%A8%E9%87%8A%E5%90%8E%E9%9D%A2%E6%8F%92%E5%85%A5%E5%86%85%E5%AE%B9), rear annotation is used to add configuration, the scene is similar to [issue](https://github.com/OBKoro1/koro1FileHeader/issues/32)
 * repair ` Date ` and ` LastEditTime ` the sequence of the fields with the [order](https://github.com/OBKoro1/koro1FileHeader/issues/38) in the configuration (always inserted into the last)
 * repair custom annotations have extra space, cannot automatically update the time [bugs](https://github.com/OBKoro1/koro1FileHeader/issues/27)
 * default in ` py ` file comments add content to remove in front of the head, [need to add](https://github.com/OBKoro1/koro1FileHeader/issues/21).
