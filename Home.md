@@ -2,11 +2,6 @@
 
 > 在vscode中用于生成文件头部注释和函数注释的插件，经过多版迭代后，插件：支持所有主流语言,功能强大，灵活方便，文档齐全，食用简单！觉得插件不错的话，就点击右上角给个Star⭐️吧~
 
-## language
-
-简体中文 | [English](https://github.com/OBKoro1/koro1FileHeader/wiki/README_en-us)
-
-
 ## 一些文档
 
 [支持语言](https://github.com/OBKoro1/koro1FileHeader/wiki/%E6%94%AF%E6%8C%81%E8%AF%AD%E8%A8%80)
