@@ -42,7 +42,7 @@
 
 1.  栗子：
 
-    ![](https://user-gold-cdn.xitu.io/2018/11/16/1671bdd20f313a29?w=662&h=744&f=gif&s=448070)
+    ![](https://raw.githubusercontent.com/OBKoro1/koro1FileHeader/master/images/updateTime.gif)
 
 
 2. 文件头部注释：
