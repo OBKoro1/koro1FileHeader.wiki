@@ -2,6 +2,10 @@
 
 > 在vscode中用于生成文件头部注释和函数注释的插件，经过多版迭代后，插件：支持所有主流语言,功能强大，灵活方便，文档齐全，食用简单！觉得插件不错的话，就给个[Star](https://github.com/OBKoro1/koro1FileHeader)⭐️吧~
 
+### 使用效果：
+
+![](https://raw.githubusercontent.com/OBKoro1/koro1FileHeader/master/images/updateTime.gif)
+
 ## 简介
 
 1. **文件头部添加注释**:
@@ -45,10 +49,6 @@
 ## 注释模板的设置
 
 设置也超方便的，[传送门](https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE)
-
-### 使用效果：
-
-![](https://raw.githubusercontent.com/OBKoro1/koro1FileHeader/master/images/updateTime.gif)
 
 ### 支持功能：
 
