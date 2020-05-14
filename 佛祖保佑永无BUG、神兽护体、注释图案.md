@@ -43,7 +43,7 @@
  *     ````':.          ':::::::::'                  ::::..
  *                        '.:::::'                    ':'````..
  * 
-* Author       : OBKoro1
+ * Author       : OBKoro1
  * Date         : 2020-04-30 15:51:08
  * LastEditors  : OBKoro1
  * LastEditTime : 2020-05-13 17:24:47
