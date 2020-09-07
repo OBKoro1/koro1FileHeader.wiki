@@ -1,10 +1,6 @@
-### 使用方式
-
-快捷键`shift+command+p` 输入注释图案/`codeDesign`就可以选择注释图案了， 如下图所示。
-
-![](https://github.com/OBKoro1/koro1FileHeader/blob/master/images/codeDesign.png?raw=true)
-
 ### GIF示例
+
+命令行注释图案示例: 
 
 ![](https://github.com/OBKoro1/koro1FileHeader/blob/master/images/codeDesign.gif?raw=true)
 
@@ -12,15 +8,83 @@
 
 注释图案不仅支持目前世面主流的注释形式，还支持自定义语言的注释形式。
 
-### 注释图案和头部注释结合
+### 命令行形式生成图案注释
+
+### 使用方式
+
+快捷键`shift+command+p` 输入`> 注释图案` 或者是 `> codeDesign`就可以选择注释图案了， 如下图所示。
+
+![](https://github.com/OBKoro1/koro1FileHeader/blob/master/images/codeDesign.png?raw=true)
+
+#### 随机注释图案
+
+快捷键`shift+command+p` 输入`> 随机` ，选中并回车即可随机生成一个注释图案。
+
+PS: 每次随机生成还挺好玩的，选择恐惧症的救星，而且有种未知的神秘感 😝
+
+#### 命令行图案注释和头部注释相结合
+
+该字段仅控制以命令行形式生成的图案注释是否附带头部注释。
 
 ```js
 "fileheader.configObj": {
-    "designAddHead": false // 默认关闭
+    "designAddHead": false // 默认关闭, 该字段仅仅控制以命令行形式生成的图案注释是否附带头部注释
 }
 ```
 
-设为`true`效果如下:
+### 图案注释替换头部注释
+
+该功能将之前生成头部注释的快捷键和自动检测生成头部注释和创建文件生成头部注释都转化为生成图案注释。
+
+ ```js
+"fileheader.configObj": {
+    "headDesign": false // 默认关闭 开启后,将生成头部注释的场景都转化为生成图案注释
+}
+```
+
+#### 采用哪个图案注释
+
+图案注释替换头部注释，采用哪个图案注释是由这项配置控制的。
+
+ ```js
+"fileheader.configObj": {
+    "headDesignName": "random" // 默认为随机图案
+}
+```
+`headDesignName`的值可以是以下字符串中的一个，如果值不正确的话，插件将会把值重置为随机(`random`)
+
+```js
+'random', // 随机
+'buddhalImg', // 佛祖
+'buddhalImgSay', // 佛祖+佛曰
+'buddhalSay', // 佛曰
+'totemDragon', // 龙图腾
+'belle', // 美女
+'coderSong', // 程序员之歌
+'loitumaGirl', // 甩葱少女
+'keyboardAll', // 全键盘
+'keyboardSmall', // 小键盘
+'totemWestDragon', // 喷火龙
+'jesus', // 耶稣
+'dog', // 狗
+'grassHorse', // 草泥马
+'grassHorse2', // 草泥马2
+'totemBat', // 蝙蝠
+```
+
+### 图案注释和头部注释相结合
+
+功能描述：生成图案注释的同时也在图案注释中生成头部注释。
+
+```js
+// 图案注释和头部注释相结合 由两个字段控制
+"fileheader.configObj": {
+    "designAddTodo": true, // 图案注释替换头部注释 默认开启
+    "designAddHead": false // 命令行生成图案注释 默认关闭该功能
+}
+```
+
+设为`true`功能效果如下:
 
 ```js
 /*
@@ -53,13 +117,18 @@
  */
 ```
 
-
 ### 注释图案征集
 
 如果有好的、有趣的注释图案，欢迎给我提issue，然后集成到插件里面去。
 
 
 ### 注释图案
+
+#### 随机注释图案
+
+ 快捷键`shift+command+p` 输入`> 随机`选中命令回车，即可使用。
+
+随机注释图案还是挺好玩的，莫名有种期待，不知道会出现什么图案，哈哈哈~
 
 #### codeDesign-佛祖
 
@@ -513,3 +582,5 @@
  *  └─────────────────────────────────────────────────────────────┘
  */
 ```
+
+
