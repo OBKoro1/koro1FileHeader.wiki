@@ -23,85 +23,15 @@ window：`ctrl+alt+j`, mac：`ctrl+cmd+j`
 }
 ```
 
-### 命令行形式生成图案注释
-
-### 使用方式
-
-快捷键`shift+command+p` 输入`> 注释图案` 或者是 `> codeDesign`就可以选择注释图案了， 如下图所示。
-
-![](https://github.com/OBKoro1/koro1FileHeader/blob/master/images/codeDesign.png?raw=true)
-
-#### 随机注释图案
-
-快捷键`shift+command+p` 输入`> 随机` ，选中并回车即可随机生成一个注释图案。
-
-PS: 每次随机生成还挺好玩的，选择恐惧症的救星，而且有种未知的神秘感 😝
-
-#### 命令行图案注释和头部注释相结合
-
-生成图案注释的同时也在图案注释中生成头部注释。
-
-```js
-"fileheader.configObj": {
-    "designAddHead": false // 默认关闭, 生成的图案注释是否附带头部注释
-}
-```
-
-### 图案注释替换头部注释
-
-描述：所有生成头部注释的场景都转化为生成图案注释。
-
-#### 使用方式
-
- ```js
-"fileheader.configObj": {
-    "headDesign": false // 默认关闭 开启后,将生成头部注释的场景都转化为生成图案注释
-}
-```
-
-1. 直接使用快捷键`ctrl+cmd+i`生成图案注释。
-2. 自动检测生成图案注释。
-    自动检测生成图案注释需要开启`designAddTodo`，否则将无法使用。
-3. 创建文件自动生成图案注释。
-
-#### 采用哪个图案注释
-
-图案注释替换头部注释，采用哪个图案注释是由这项配置控制的。
-
- ```js
-"fileheader.configObj": {
-    "headDesignName": "random" // 默认为随机图案
-}
-```
-`headDesignName`的值可以是以下字符串中的一个，如果值不正确的话，插件将会把值重置为随机(`random`)
-
-```js
-'random', // 随机
-'buddhalImg', // 佛祖
-'buddhalImgSay', // 佛祖+佛曰
-'buddhalSay', // 佛曰
-'totemDragon', // 龙图腾
-'belle', // 美女
-'coderSong', // 程序员之歌
-'loitumaGirl', // 甩葱少女
-'keyboardAll', // 全键盘
-'keyboardSmall', // 小键盘
-'totemWestDragon', // 喷火龙
-'jesus', // 耶稣
-'dog', // 狗
-'grassHorse', // 草泥马
-'grassHorse2', // 草泥马2
-'totemBat', // 蝙蝠
-```
-
-### 图案注释和头部注释相结合
+#### 图案注释和头部注释相结合
 
 功能描述：生成图案注释的同时也在图案注释中生成头部注释。
+
+使用范围：命令行生成头部注释和快捷键生成头部注释。
 
 ```js
 // 图案注释和头部注释相结合 由两个字段控制
 "fileheader.configObj": {
-    "designAddTodo": true, // 图案注释替换头部注释 默认开启
     "designAddHead": false // 命令行生成图案注释 默认关闭该功能
 }
 ```
@@ -139,10 +69,81 @@ PS: 每次随机生成还挺好玩的，选择恐惧症的救星，而且有种�
  */
 ```
 
+### 命令行形式生成图案注释
+
+### 使用方式
+
+快捷键`shift+command+p` 输入`> 注释图案` 或者是 `> codeDesign`就可以选择注释图案了， 如下图所示。
+
+![](https://github.com/OBKoro1/koro1FileHeader/blob/master/images/codeDesign.png?raw=true)
+
+#### 随机注释图案
+
+快捷键`shift+command+p` 输入`> 随机` ，选中并回车即可随机生成一个注释图案。
+
+PS: 每次随机生成还挺好玩的，选择恐惧症的救星，而且有种未知的神秘感 😝
+
+#### 命令行图案注释和头部注释相结合
+
+生成图案注释的同时也在图案注释中生成头部注释。
+
+```js
+"fileheader.configObj": {
+    "designAddHead": false // 默认关闭, 生成的图案注释是否附带头部注释
+}
+```
+
+### 头部注释带上图案注释
+
+描述：所有生成头部注释的场景都会生成图案注释。
+
+如上文的图案注释和头部注释相结合。
+
+#### 使用方式
+
+ ```js
+"fileheader.configObj": {
+    "headDesign": false // 默认关闭 开启后,所有生成头部注释的场景都会生成图案注释
+}
+```
+
+1. 直接使用快捷键`ctrl+cmd+i`头部注释。
+2. 自动检测生成头部注释。
+3. 创建文件自动生成头部注释。
+
+#### 采用哪个图案注释
+
+图案注释替换头部注释，采用哪个图案注释是由这项配置控制的。
+
+ ```js
+"fileheader.configObj": {
+    "headDesignName": "random" // 默认为随机图案
+}
+```
+`headDesignName`的值可以是以下字符串中的一个，如果值不正确的话，插件将会把值重置为随机(`random`)
+
+```js
+'random', // 随机
+'buddhalImg', // 佛祖
+'buddhalImgSay', // 佛祖+佛曰
+'buddhalSay', // 佛曰
+'totemDragon', // 龙图腾
+'belle', // 美女
+'coderSong', // 程序员之歌
+'loitumaGirl', // 甩葱少女
+'keyboardAll', // 全键盘
+'keyboardSmall', // 小键盘
+'totemWestDragon', // 喷火龙
+'jesus', // 耶稣
+'dog', // 狗
+'grassHorse', // 草泥马
+'grassHorse2', // 草泥马2
+'totemBat', // 蝙蝠
+```
+
 ### 注释图案征集
 
 如果有好的、有趣的注释图案，欢迎给我提issue，然后集成到插件里面去。
-
 
 ### 注释图案
 
