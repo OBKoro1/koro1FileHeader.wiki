@@ -5,6 +5,8 @@
 
 ![](https://github.com/OBKoro1/koro1FileHeader/blob/master/images/codeDesign.gif?raw=true)
 
+**觉得插件蛮好玩的，做的还不错，就点个Star吧**~
+
 ### 支持各种语言的注释
 
 注释图案不仅支持目前世面主流的注释形式，还支持自定义语言的注释形式。
